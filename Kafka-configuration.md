@@ -4,7 +4,7 @@
     
 in production environment set --replication-factor 2 or 3
 
-### Cleanup polycy
+### Cleanup policy
 
     log.segment.byte
     log.segment.ms
